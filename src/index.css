@@ -35,10 +35,9 @@
   .display-heading { font-family: 'Barlow Condensed', Impact, sans-serif; font-weight: 800; text-transform: uppercase; line-height: 0.95; }
 }
 
-.neon-text { color: #60A5FA; text-shadow: 0 0 20px rgba(96, 165, 250, 0.5); }
-
-  background: #4FC3F7;
-  color: #0A0A0A;
+.neon-text { 
+  color: #60A5FA; 
+  text-shadow: 0 0 20px rgba(96, 165, 250, 0.5); 
 }
 
 /* ══════════════════════════════
