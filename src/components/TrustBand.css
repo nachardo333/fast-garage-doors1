@@ -1,0 +1,21 @@
+.trust-band {
+  background: #4FC3F7;
+  padding: 13px 5%;
+  overflow: hidden;
+}
+
+.trust-band__inner {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 48px;
+}
+
+.trust-band__item {
+  font-size: 12px;
+  font-weight: 800;
+  color: #0A0A0A;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  font-family: 'Inter', sans-serif;
+}
