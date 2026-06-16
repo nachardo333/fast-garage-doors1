@@ -5,11 +5,17 @@ export default {
     extend: {
       colors: {
         carbon: {
-          900: '#0f172a',
-          800: '#111827',
-          700: '#1f2937',
+          950: '#0a0a0a',
+          900: '#121212',
+          800: '#1a1a1a',
+          700: '#242424',
+          600: '#2e2e2e',
         },
-        neon: '#60A5FA',
+        neon: {
+          DEFAULT: '#39FF14',
+          dim: '#2dd10f',
+          muted: '#1a7a09',
+        },
       },
       fontFamily: {
         body: ['Inter', 'sans-serif'],
@@ -18,4 +24,4 @@ export default {
     },
   },
   plugins: [],
-};
+}
